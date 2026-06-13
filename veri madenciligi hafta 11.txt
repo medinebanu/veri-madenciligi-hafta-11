@@ -1,0 +1,47 @@
+
+
+row data (ham veri)
+preprocess
+train (eğitim)
+asset (değerlendirme)
+
+outlier (aykırı değer)
+yapay zeka istatistik versiyonu kendisi öğrenir
+aykırı değerleri elemeliyiz ya da ortalama almalıyız
+sistemimiz hata vermesin diye
+veriler dağınıksa varyans yuksektir
+(eleme yapılır)
+veriler bir duzende ilerliyotsa varyans düşüktür
+(ortalama alınır)
+(risk analizi)
+predict (tahminleme)
+unsupervised(rehbersiz eğitim)
+>>>>> kümeleme(clustiring)
+
+gelir.mean()
+ max()
+ min()
+ortalama alma fonk
+
+Elbow Method(grafikte dirsek olusması)
+
+İŞ ZEKÂSI YORUMU (EN ÖNEMLİ KISIM)
+K=3 için segmentler:
+(k=3 demek 3 tane en yakın komsuya bakıcak
+3 küme olustrucak)
+Küme0 → Riskli müşteriler (Açlar) düşük gelir 
+düşük kredi puanı kredi verilmemeli / düşük limit
+(versen geri alamazsın)
+
+Küme1 → Orta segment (orta direk) orta gelir 
+orta kredi puanı kontrollü kredi (gelirine göre kredi ver)
+
+Küme2 → Boynu Kalın müşteriler yüksek gelir 
+yüksek kredi puanı yüksek limit / özel teklifler 
+(Boyun kalınlığına göre daha fazla teklif ver)
+
+
+
+
+
+
